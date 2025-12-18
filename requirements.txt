@@ -1,0 +1,9 @@
+langchain-community
+langchain-core
+langchain-openai
+langchain-text-splitters
+langchain-postgres
+python-dotenv
+openai
+fastapi[standard]
+uvicorn
