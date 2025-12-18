@@ -7,3 +7,5 @@ python-dotenv
 openai
 fastapi[standard]
 uvicorn
+langgraph
+pypdf

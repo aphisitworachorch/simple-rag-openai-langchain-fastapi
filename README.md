@@ -1,5 +1,12 @@
 # Super-simple AI-driven RAG System ⚛️
 
+### Technology Stack
+- FastAPI
+- PostgreSQL
+- PGVector
+- **LangChain with OpenAI, LangGraph, Document Extraction with PyPDF, LangChain with Vector Store (PGVector)**
+- Docker
+
 ### Prerequisites
 - Docker (with Docker Compose)
 - PostgreSQL with PGVector Support

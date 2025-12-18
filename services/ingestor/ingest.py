@@ -6,7 +6,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 from configuration.config import EMBEDDINGS, COLLECTION_NAME, CONNECTION
 
-
+# Ingest PDF
 def ingest_pdf(pdf_path: str):
     try:
         # 1. Load PDF
@@ -27,13 +27,14 @@ def ingest_pdf(pdf_path: str):
             collection_name=COLLECTION_NAME,
         )
 
+        # Add chunks to vector DB
         vector.add_documents(chunks)
 
         print(f"Ingested {len(chunks)} chunks")
     except Exception as e:
         print(e)
 
-
+# Run Ingest (Path Traversal)
 def run_ingest():
     path = Path("data")
     for file in path.iterdir():

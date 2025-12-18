@@ -14,6 +14,6 @@ LLM = ChatOpenAI(
     temperature=0
 )
 
-COLLECTION_NAME = "ap_kb"
+COLLECTION_NAME = os.getenv("DB_COLLECTION", "")
 
 CONNECTION = os.getenv("DB_CONNECTION", "")

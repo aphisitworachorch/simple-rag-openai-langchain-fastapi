@@ -10,6 +10,7 @@ vectordb = PGVector(
     collection_name=COLLECTION_NAME,
 )
 
+# Create Retriever
 retriever = vectordb.as_retriever(search_kwargs={"k": 6})
 
 # --- Nodes ---
@@ -17,7 +18,7 @@ def retrieve(state: RAGState):
     docs = retriever.invoke(state["question"])
     return {"documents": docs}
 
-
+# Generate Answer
 def generate_answer(state: RAGState):
     context = "\n\n".join(d.page_content for d in state["documents"])
 
